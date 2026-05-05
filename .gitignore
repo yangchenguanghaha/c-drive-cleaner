@@ -182,3 +182,6 @@ dist/
 # Temporary files
 *.tmp
 *.temp
+
+# Git credentials
+.git-credentials
